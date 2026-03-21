@@ -1,0 +1,25 @@
+.navbar {
+    background-color:var(--main-color) ;
+    display:flex;
+    justify-content: space-around;
+ }  
+ .nav-list {
+    display:flex;
+    list-style: none;
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+ } 
+ .nav-list li a {
+    display: block;
+    padding: 15px 20px;
+    color: var(--white);
+   /*transition: background 0.3s;*/
+ }
+ .nav-list li a:hover {
+    background-color: var(--secundary-color);
+ }
+
+ .logo-header {
+   max-width:  250px;
+ }

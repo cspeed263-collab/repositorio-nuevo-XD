@@ -1,0 +1,131 @@
+body {
+    background-color: grey;
+}
+.box1 {
+    animation: box1;
+    animation-duration:  6s; 
+    position: relative;
+    animation-iteration-count: infinite;
+    margin: 15px;
+}
+/*@keyframes box {
+    0% {
+        background-color:red ;
+    } 
+    100% {
+        background-color: green;
+    }
+}*/
+@keyframes box1 {
+    0% {
+        color: black; 
+        left:0px; 
+        
+    }
+    
+    100% {
+        color: black;
+        left:590px; 
+        
+    }
+} 
+.box2 {
+    animation: box2;
+    animation-duration:  6s; 
+    position: relative;
+    animation-iteration-count: infinite;
+    margin: 15px;
+}
+/*@keyframes box {
+    0% {
+        background-color:red ;
+    } 
+    100% {
+        background-color: green;
+    }
+}*/
+
+@keyframes box2 {
+    0% {
+        color: blue; 
+        left:0px; 
+        
+    }
+    
+    100% {
+        color: blue;
+        left: 550px; 
+        
+    }
+}
+.box3 {
+    animation: box3;
+    animation-duration:  6s; 
+    position: relative;
+    animation-iteration-count: infinite;
+    margin: 15px;
+}
+/*@keyframes box {
+    0% {
+        background-color:red ;
+    } 
+    100% {
+        background-color: green;
+    }
+}*/
+
+@keyframes box3 {
+    0% {
+        color: green; 
+        left:0px; 
+        
+    }
+    
+    100% {
+        color: green;
+        left:450px; 
+    }
+}
+.box4 {
+    animation: box4;
+    animation-duration:  6s; 
+    position: relative;
+    animation-iteration-count: infinite;
+    margin: 15px;
+}
+/*@keyframes box {
+    0% {
+        background-color:red ;
+    } 
+    100% {
+        background-color: green;
+    }
+}*/
+
+@keyframes box4{
+    0% {
+        color:red; 
+        left:0px; 
+        
+    }
+    
+    100% {
+        color:red;
+        left:400px; 
+        
+    }
+}
+.button {
+    width: 250px;
+    padding: 15px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 15px;
+    transition:
+    width: 2s
+    height 4s 
+    background-color 3s;
+} 
+.button:hover {
+    background-color: blue;
+}

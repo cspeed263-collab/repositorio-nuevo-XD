@@ -1,0 +1,35 @@
+/*FOOTER*/
+.footer {
+  background-color: var(--black);
+  display: grid;
+  grid-template-columns:auto auto auto auto ;
+  color: var(--white);
+  padding: 50px 10px 30px 10px;
+}
+.logo-footer {
+  width: 250px;
+}
+.footer h3{
+  font-size: 1.6rem ;
+  font-weight: 900;
+}
+.footer p {
+  color: var(--white);
+
+}
+.footer a {
+  color: var(--white);
+}
+.social-icons{
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+}.copyright {
+  background-color: var(--gray-dark);
+  font-size: 12px;
+  
+  padding:15px 30px ;
+}
+.copyright p {
+  color: var(--gray);
+}

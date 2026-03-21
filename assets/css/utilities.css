@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+}
+html {
+  box-sizing: border-box;
+}
+*,
+*:after,
+*:before {
+  box-sizing: inherit;/*esto obliga a todos los elementos a heredar las propiedades del padre*/
+}
+:root{ 
+    --main-color: #1c0770;
+    --secundary-color:#261cc1;
+    --yellow:#f1ff5e;
+    --black: black;
+    --gray:gray;
+    --white:white;
+    --gray-dark:#343434;
+ }
+ ul {
+   list-style:none;
+ }
+ a {
+   text-decoration: none;
+ }
+ 
+ 
+.center {
+  text-align: center;
+}
+h2{
+  font-size: 2.4em;
+}
+p {
+  font-size: 1rem;
+  color: var(--gray-dark);
+}
